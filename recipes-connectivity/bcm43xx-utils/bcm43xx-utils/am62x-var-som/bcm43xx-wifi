@@ -95,6 +95,7 @@ wifi_up()
 wifi_down()
 {
 	# Unload WIFI driver
+	modprobe -r brcmfmac_wcc || true
 	modprobe -r brcmfmac
 
 	# Unbind WIFI device from MMC controller
