@@ -9,7 +9,7 @@ SRC_URI += "file://fw_env.config"
 UBOOT_GIT_URI = "git://github.com/varigit/ti-u-boot"
 BRANCH = "ti-u-boot-2025.01_11.02.08.02_var01"
 
-SRCREV = "2becf2920500e070085deaf7775e5c19b94e2db0"
+SRCREV = "f842cce0c46d12d1d5de7ded15d70570308703ae"
 
 COMPATIBLE_MACHINE = "(am62x-var-som|am62px-var-som)"
 
