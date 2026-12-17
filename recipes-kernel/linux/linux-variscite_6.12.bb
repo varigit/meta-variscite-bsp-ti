@@ -17,8 +17,8 @@ KERNEL_EXTRA_ARGS += "LOADADDR=${UBOOT_ENTRYPOINT} \
 
 S = "${WORKDIR}/git"
 
-BRANCH = "ti-linux-6.12.y_11.02.08.02_var01"
-SRCREV = "de50f43e351e93931ba05aca9814e85583ce0fa6"
+BRANCH = "ti-linux-6.12.y_11.02.xx_var01"
+SRCREV = "c597b28ac48b1b28b5f977e79bc237b77403a4c9"
 PV = "6.12.57+git"
 KBUILD_DEFCONFIG = "am62x_var_defconfig"
 
