@@ -8,10 +8,10 @@ RREPLACES:${PN} = "kernel-module-nxp89xx"
 RPROVIDES:${PN} = "kernel-module-nxp89xx"
 RCONFLICTS:${PN} = "kernel-module-nxp89xx"
 
-SRCBRANCH = "lf-6.12.20_2.0.0"
+SRCBRANCH = "lf-6.18.54_2.2.0"
 MRVL_SRC ?= "git://github.com/nxp-imx/mwifiex.git;protocol=https"
 SRC_URI = "${MRVL_SRC};branch=${SRCBRANCH}"
-SRCREV = "7a8beaa1605cb0870dc7ba3312c76df91cb0d6cf"
+SRCREV = "6236513808d3c77e7eda78a710f34c776b627dd0"
 
 S = "${WORKDIR}/git"
 
